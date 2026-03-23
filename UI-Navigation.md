@@ -15,7 +15,7 @@ After signing in, most pages share the same application shell:
 
 ## 1. Login page
 
-![Login page screenshot](images/login-page.png)
+<img width="275" height="308" alt="login-page" src="https://github.com/user-attachments/assets/13ff6eb6-ca9d-4eee-ae1a-9de93e06730a" />
 
 ### Purpose
 The Login page is the secure entry point into Open Fabric Studio. Users authenticate with their email address and password before they can access the network management workspace.
@@ -34,7 +34,8 @@ Use this page whenever a user needs to start a new session or re-authenticate af
 
 ## 2. Topology page
 
-![Topology page screenshot](images/topology-page.png)
+<img width="955" height="464" alt="topology-page" src="https://github.com/user-attachments/assets/b2155314-2ed9-47e9-9549-7c877880ada9" />
+
 
 ### Purpose
 The Topology page is the main operational view for the live network. It combines the visual topology canvas with a side panel that shows either the full device list or details for the currently selected device.
@@ -53,7 +54,7 @@ This is usually the first page operators use after login because it gives the fa
 
 ## 3. Network Devices page
 
-![Network Devices page screenshot](images/network-devices-page.png)
+<img width="956" height="467" alt="network-devices-page" src="https://github.com/user-attachments/assets/e3763819-07bb-4a6f-b331-40f677dc2b14" />
 
 ### Purpose
 The Network Devices page is the switch registry and device administration workspace. It separates the page into a device list on the left and a detailed device panel on the right.
@@ -72,7 +73,7 @@ Use this page when onboarding switches, updating management details, or confirmi
 
 ## 4. Network Intent page
 
-![Network Intent page screenshot](images/network-intent-page.png)
+<img width="958" height="469" alt="network-intent-page" src="https://github.com/user-attachments/assets/9c53baf5-dbc4-489d-a420-1eed2737f43c" />
 
 ### Purpose
 The Network Intent page defines the desired global network configuration for the fabric. It is the planning and staging workspace for configuration changes that affect multiple switches.
@@ -103,7 +104,8 @@ This page is the control center for change management. It helps teams define int
 
 ## 5. Edge Config page
 
-![Edge Config page screenshot](images/edge-config-page.png)
+<img width="956" height="466" alt="edge-config-page" src="https://github.com/user-attachments/assets/4f2f9783-e48a-4821-88ff-d442c78f3eb9" />
+
 
 ### Purpose
 The Edge Config page focuses on access or endpoint-facing interfaces. It helps users classify switch ports as edge ports, review excluded interfaces, and manage edge-specific intent separately from trunk and fabric links.
@@ -123,7 +125,7 @@ This page is especially useful for assigning edge behavior consistently across a
 
 ## 6. Edge Devices page
 
-![Edge Devices page screenshot](images/edge-devices-page.png)
+<img width="957" height="467" alt="edge-devices-page" src="https://github.com/user-attachments/assets/097a571f-2add-4ef1-9581-e99e4022bda6" />
 
 ### Purpose
 The Edge Devices page is the endpoint inventory for devices connected to switch ports. It combines discovery data with operator-maintained metadata.
@@ -144,7 +146,7 @@ This page helps operators map real-world endpoints such as controllers, processo
 
 ## 7. Audit Log page
 
-![Audit Log page screenshot](images/audit-log-page.png)
+<img width="956" height="466" alt="audit-log-page" src="https://github.com/user-attachments/assets/688cb484-e3a7-4d44-80e0-19f6cfc6c764" />
 
 ### Purpose
 The Audit Log page provides an operational history of system activity. It is intended for review, troubleshooting, and accountability.
@@ -163,7 +165,7 @@ Use this page to confirm what happened, when it happened, and how severe the eve
 
 ## 8. Settings page
 
-![Settings page screenshot](images/settings-page.png)
+<img width="953" height="466" alt="settings-page" src="https://github.com/user-attachments/assets/1a98c62c-2ef3-4c12-9360-a59b69a4b56c" />
 
 ### Purpose
 The Settings page is the administrative workspace for platform behavior, import/export tasks, user management, and optional deployment controls.
@@ -187,7 +189,7 @@ This page centralizes day-two administration tasks that affect how the platform 
 
 ## 9. Debug Device Inventory page
 
-![Debug Device Inventory page screenshot](images/debug-device-inventory-page.png)
+<img width="956" height="467" alt="debug-device-inventory-page" src="https://github.com/user-attachments/assets/3081664b-d68c-433c-a8a0-c92b42292e8f" />
 
 ### Purpose
 The Debug Device Inventory page is an admin-only maintenance view for inspecting raw device rows stored in the database.
